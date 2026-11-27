@@ -3,6 +3,7 @@
     "api/ai.js": { "maxDuration": 300, "memory": 1024 }
   },
   "rewrites": [
-    { "source": "/play", "destination": "/play.html" }
+    { "source": "/play", "destination": "/play.html" },
+    { "source": "/play/", "destination": "/play.html" }
   ]
 }

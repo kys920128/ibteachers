@@ -42,13 +42,14 @@ label.f-label{display:block; font-size:12.5px; font-weight:700; color:var(--ink2
 /* ── layout ── */
 .topbar{position:sticky; top:0; z-index:50; background:var(--navy); color:#fff; padding:10px 18px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; box-shadow:0 2px 10px rgba(0,0,0,.18)}
 .brand{display:flex; align-items:center; gap:10px}
-.brand .logo{width:34px; height:34px; border-radius:9px; background:linear-gradient(135deg,#2f6fdd,#0e7f8c); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:15px; letter-spacing:-.5px}
+.brand .logo{width:34px; height:34px; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:15px; letter-spacing:-.5px}
 .brand h1{font-size:16px; font-weight:800; letter-spacing:-.01em}
 .brand .ver{font-size:11px; opacity:.65; font-weight:500}
 .top-controls{display:flex; align-items:center; gap:8px; margin-left:auto; flex-wrap:wrap}
 .top-controls .seg{display:flex; background:rgba(255,255,255,.12); border-radius:8px; padding:3px}
 .top-controls .seg button{border:0; background:transparent; color:#cdd9ea; padding:5px 12px; border-radius:6px; font-size:13px; font-weight:700}
 .top-controls .seg button.on{background:#fff; color:var(--navy)}
+.i{width:1.05em; height:1.05em; flex:none; vertical-align:-.17em; fill:none; stroke:currentColor; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round}
 .btn{border:0; border-radius:9px; padding:8px 14px; font-size:13.5px; font-weight:700; display:inline-flex; align-items:center; gap:6px; transition:filter .15s}
 .btn:hover{filter:brightness(1.06)}
 .btn-primary{background:var(--blue); color:#fff}
@@ -84,7 +85,7 @@ main{flex:1; padding:22px 26px 80px; max-width:1080px; margin:0 auto; width:100%
 .tab-panel.on{display:block}
 
 /* ── 사이드바 그룹·파이프라인 ── */
-.side-group{font-size:11px; font-weight:800; color:#94a3b8; letter-spacing:.08em; padding:8px 10px 4px}
+.side-group{font-size:12px; font-weight:700; color:#94a3b8; padding:8px 10px 4px}
 .side-divider{border-top:1px solid var(--line); margin:10px 6px}
 .step-btn .sub{display:block; font-size:10.5px; font-weight:600; color:#94a3b8; margin-top:1px}
 .step-btn.flow{position:relative}
@@ -124,8 +125,8 @@ table.tbl{width:100%; border-collapse:collapse; font-size:13.5px}
 
 /* progress */
 .pbar{height:9px; background:#e8edf3; border-radius:99px; overflow:hidden}
-.pbar>div{height:100%; background:linear-gradient(90deg,var(--blue),var(--teal)); border-radius:99px; transition:width .3s}
-.pbar.over>div{background:linear-gradient(90deg,#f59e0b,#dc2626)}
+.pbar>div{height:100%; background:var(--blue); border-radius:99px; transition:width .3s}
+.pbar.over>div{background:#dc2626}
 
 /* unit cards */
 .unit-card{border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:12px; background:#fcfdfe}
@@ -169,7 +170,7 @@ details.gloss summary{font-weight:700; font-size:14px; color:var(--navy); cursor
 details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
 
 /* toast */
-#toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px); background:var(--navy); color:#fff; padding:10px 20px; border-radius:10px; font-size:13.5px; font-weight:600; opacity:0; pointer-events:none; transition:all .25s; z-index:99; box-shadow:0 6px 24px rgba(0,0,0,.25)}
+#toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px); background:var(--navy); color:#fff; padding:10px 20px; border-radius:10px; font-size:13.5px; font-weight:600; opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; z-index:99; box-shadow:0 6px 24px rgba(0,0,0,.25)}
 #toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
 
 /* print */
@@ -205,6 +206,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wand" viewBox="0 0 24 24"><path d="m15 4 5 5L9 20H4v-5z"/><path d="M19 2v3M17.5 3.5h3M5 3v2M4 4h2"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol><symbol id="i-filepen" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4"/><path d="M14 3v5h5"/><path d="m18.4 13.6 2 2L15 21h-2v-2z"/></symbol><symbol id="i-clip" viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3h11l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M7 3v5h8M7 21v-7h10v7"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></symbol><symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol></svg>
 
 <header class="topbar">
   <div class="brand">
@@ -224,16 +226,16 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
       <button data-l="HL">HL</button>
     </div>
     <button class="btn btn-ghost-dark btn-sm" id="btnUndo" style="display:none">↩ 되돌리기</button>
-    <button class="btn btn-ghost-dark btn-sm" id="btnSample">✨ 샘플 불러오기</button>
-    <button class="btn btn-ghost-dark btn-sm" id="btnSaveJson" title="작업 파일(.json)을 내려받습니다. 다음에 '이어서 작업'으로 열면 지금 상태 그대로 이어집니다. Word 문서로 뽑으려면 왼쪽 '가져오기·내보내기'를 쓰세요.">💾 작업 저장 (.json)</button>
-    <button class="btn btn-ghost-dark btn-sm" id="btnLoadJson" title="지난번에 저장한 작업 파일(.json)을 열어 이어서 작업합니다.">📂 이어서 작업</button>
+    <button class="btn btn-ghost-dark btn-sm" id="btnSample"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> 샘플 불러오기</button>
+    <button class="btn btn-ghost-dark btn-sm" id="btnSaveJson" title="작업 파일(.json)을 내려받습니다. 다음에 '이어서 작업'으로 열면 지금 상태 그대로 이어집니다. Word 문서로 뽑으려면 왼쪽 '가져오기·내보내기'를 쓰세요."><svg class="i" aria-hidden="true"><use href="#i-save"/></svg> 작업 저장 (.json)</button>
+    <button class="btn btn-ghost-dark btn-sm" id="btnLoadJson" title="지난번에 저장한 작업 파일(.json)을 열어 이어서 작업합니다."><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg> 이어서 작업</button>
     <input type="file" id="fileInput" accept=".json,.docx,.doc,.txt,.md" style="display:none">
   </div>
 </header>
 
 <div class="app">
   <nav class="sidebar">
-    <button class="step-btn" data-step="home"><span class="num">🏠</span> 진행 현황</button>
+    <button class="step-btn" data-step="home"><span class="num"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg></span> 진행 현황</button>
     <div class="side-group">설계 흐름</div>
     <button class="step-btn flow on" data-step="course"><span class="num">1</span> <span>코스 아웃라인<span class="sub" data-rail="course"></span></span></button>
     <button class="step-btn flow" data-step="unit"><span class="num">2</span> <span>유닛 플래너<span class="sub" data-rail="unit"></span></span></button>
@@ -242,8 +244,8 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
     <button class="step-btn flow last" data-step="grading"><span class="num">5</span> <span>채점·피드백<span class="sub" data-rail="grading"></span></span></button>
     <div class="side-divider"></div>
     <div class="side-group">도구</div>
-    <button class="step-btn" data-step="ai"><span class="num">🤖</span> AI 초안 만들기</button>
-    <button class="step-btn" data-step="export"><span class="num">📂</span> 가져오기·내보내기</button>
+    <button class="step-btn" data-step="ai"><span class="num"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg></span> AI 초안 만들기</button>
+    <button class="step-btn" data-step="export"><span class="num"><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg></span> 가져오기·내보내기</button>
     <button class="step-btn" data-step="help"><span class="num">?</span> 도움말·용어</button>
     <div class="side-note">
       ⚠️ 데이터는 브라우저 화면에만 있습니다. 작업 후 <b>저장(JSON)</b> 버튼으로 파일을 내려받아 보관하세요.<br><br>
@@ -263,7 +265,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
   <!-- ═══════════ 홈 : 진행 현황판 ═══════════ -->
   <section class="step-panel" id="panel-home">
     <div class="page-head">
-      <h2>🏠 진행 현황 <span class="eng">Progress Board</span></h2>
+      <h2><svg class="i" aria-hidden="true"><use href="#i-home"/></svg> 진행 현황 <span class="eng">Progress Board</span></h2>
       <p>단원마다 ①아웃라인 → ②플래너 → ③차시 → ④평가가 어디까지 왔는지 한눈에 봅니다. 칸을 누르면 바로 그 자리로 이동합니다.</p>
     </div>
     <div class="card">
@@ -279,7 +281,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
   <!-- ═══════════ STEP 1 : 코스 아웃라인 ═══════════ -->
   <section class="step-panel on" id="panel-course">
     <div class="page-head">
-      <h2>① 코스 아웃라인 <span class="eng">Course Outline</span> <button class="btn btn-soft btn-sm" style="float:right" onclick="goAI('outline')">🤖 AI 검토 프롬프트</button></h2>
+      <h2>① 코스 아웃라인 <span class="eng">Course Outline</span> <button class="btn btn-soft btn-sm" style="float:right" onclick="goAI('outline')"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> AI 검토 프롬프트</button></h2>
       <p>IB 인증 시 제출하는 공식 「Diploma Programme course outline」 양식의 구조를 그대로 따릅니다. 탭을 오가며 채우세요 — 순서는 자유입니다. 주황 숫자는 아직 못 채운 곳의 개수입니다.</p>
     </div>
 
@@ -325,7 +327,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
     <div class="card">
       <h3><span class="chip">1. Course outline</span>단원(토픽) 구성 — Year 1 / Year 2 <span class="eng">Topic · Contents · Time · Assessment · Resources</span></h3>
       <div style="display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap">
-        <button class="btn btn-primary btn-sm" id="btnPreset">⚡ 공식 토픽으로 단원 자동 구성</button>
+        <button class="btn btn-primary btn-sm" id="btnPreset"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg> 공식 토픽으로 단원 자동 구성</button>
         <span class="hint" style="align-self:center">※ 처음부터 새로 짤 때 쓰는 골격 생성 버튼 — 현재 구성을 지우고 공식 토픽 기본 골격으로 대체합니다</span>
         <button class="btn btn-soft btn-sm" id="btnAddUnit">＋ 단원 추가</button>
         <button class="btn btn-danger btn-sm" id="btnClearUnits">비우기</button>
@@ -339,7 +341,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
     <div class="card">
       <h3 id="iaCardTitle"><span class="chip">2. IA</span>내부평가 계획 — 수학적 탐구 <span class="eng">Internal assessment: mathematical exploration</span></h3>
       <div class="callout info" id="iaCardInfo">IB 양식 원문: IA를 <b>언제 처음 소개하고, 어떤 단계로 진행하며, 언제 마감하는지</b> 서술해야 합니다. IA는 총점의 20%, 준거 A~E 합계 20점, 권장 분량 12~20쪽입니다.</div>
-      <button class="btn btn-soft btn-sm" id="btnIaPreset" style="margin-bottom:10px">📋 표준 일정 초안 채우기</button>
+      <button class="btn btn-soft btn-sm" id="btnIaPreset" style="margin-bottom:10px"><svg class="i" aria-hidden="true"><use href="#i-clip"/></svg> 표준 일정 초안 채우기</button>
       <div class="grid2">
         <div class="field"><label class="f-label">IA 첫 소개 시점</label><input id="f-iaIntro" data-outline="iaIntro" placeholder="예: DP 1년차 2학기 시작(9월)"></div>
         <div class="field"><label class="f-label">최종 제출 마감</label><input id="f-iaDue" data-outline="iaDue" placeholder="예: DP 2년차 1학기 말(3월 중순)"></div>
@@ -353,17 +355,17 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
     <div class="card">
       <h3><span class="chip">3~6. 연계</span>TOK · ATL · 국제적 소양 · 학습자상</h3>
       <div class="sec-block" style="border-top:0; padding-top:0; margin-top:0">
-        <h4>TOK 연계 <span class="eng">Links to TOK</span> <span class="mini-btns"><button class="btn btn-soft btn-sm" data-bank="tok" data-target="f-tok">💡 예시 넣기</button></span></h4>
+        <h4>TOK 연계 <span class="eng">Links to TOK</span> <span class="mini-btns"><button class="btn btn-soft btn-sm" data-bank="tok" data-target="f-tok"><svg class="i" aria-hidden="true"><use href="#i-bulb"/></svg> 예시 넣기</button></span></h4>
         <p class="hint" style="margin-bottom:6px">양식 요구: 아웃라인의 토픽 중 하나를 골라, 그 토픽을 TOK와 연계해 어떻게 수업할지 설명.</p>
-        <textarea id="f-tok" data-outline="tok" rows="4" placeholder="토픽 하나를 골라 TOK 연계 수업 계획을 구체적으로 — 「💡 예시 넣기」로 이 과목의 예시를 볼 수 있습니다"></textarea>
+        <textarea id="f-tok" data-outline="tok" rows="4" placeholder="토픽 하나를 골라 TOK 연계 수업 계획을 구체적으로 — 「예시 넣기」로 이 과목의 예시를 볼 수 있습니다"></textarea>
       </div>
       <div class="sec-block">
-        <h4>학습접근방법 ATL <span class="eng">Approaches to learning</span> <span class="mini-btns"><button class="btn btn-soft btn-sm" data-bank="atl" data-target="f-atl">💡 예시 넣기</button></span></h4>
+        <h4>학습접근방법 ATL <span class="eng">Approaches to learning</span> <span class="mini-btns"><button class="btn btn-soft btn-sm" data-bank="atl" data-target="f-atl"><svg class="i" aria-hidden="true"><use href="#i-bulb"/></svg> 예시 넣기</button></span></h4>
         <p class="hint" style="margin-bottom:6px">양식 요구: 토픽 하나를 예로 들어 ATL 기능(사고·의사소통·사회성·자기관리·조사)을 어떻게 기를지 설명.</p>
         <textarea id="f-atl" data-outline="atl" rows="4"></textarea>
       </div>
       <div class="sec-block">
-        <h4>국제적 소양 <span class="eng">International mindedness</span> <span class="mini-btns"><button class="btn btn-soft btn-sm" data-bank="im" data-target="f-im">💡 예시 넣기</button></span></h4>
+        <h4>국제적 소양 <span class="eng">International mindedness</span> <span class="mini-btns"><button class="btn btn-soft btn-sm" data-bank="im" data-target="f-im"><svg class="i" aria-hidden="true"><use href="#i-bulb"/></svg> 예시 넣기</button></span></h4>
         <p class="hint" style="margin-bottom:6px">양식 요구: 서로 다른 문화적 관점에서 분석할 수 있는 토픽 하나를 고르고, 이유와 활용 자료를 설명.</p>
         <textarea id="f-im" data-outline="im" rows="4"></textarea>
       </div>
@@ -386,7 +388,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
   <!-- ═══════════ STEP 2 : 유닛 플래너 ═══════════ -->
   <section class="step-panel" id="panel-unit">
     <div class="page-head">
-      <h2>② 유닛 플래너 <span class="eng">DP Unit Planner</span> <button class="btn btn-soft btn-sm" style="float:right" onclick="goAI('unitplan')">🤖 AI로 정교화</button></h2>
+      <h2>② 유닛 플래너 <span class="eng">DP Unit Planner</span> <button class="btn btn-soft btn-sm" style="float:right" onclick="goAI('unitplan')"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> AI로 정교화</button></h2>
       <p>IB 공식 「DP unit planner」 템플릿 구조입니다. 단원을 선택하고 <b>초안 자동 생성</b>을 누르면 예시은행을 바탕으로 빈칸을 채워줍니다 — 이후 우리 반에 맞게 다듬으세요.</p>
     </div>
 
@@ -395,7 +397,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
       <div class="grid2">
         <div class="field"><label class="f-label">단원</label><select id="up-unitSel"></select></div>
         <div class="field" style="display:flex; align-items:flex-end; gap:8px">
-          <button class="btn btn-primary" id="btnUpDraft">✨ 초안 자동 생성</button>
+          <button class="btn btn-primary" id="btnUpDraft"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> 초안 자동 생성</button>
           <button class="btn btn-danger btn-sm" id="btnUpClear">이 플래너 비우기</button>
         </div>
       </div>
@@ -418,7 +420,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
         <div class="field"><label class="f-label">핵심 이해 <span class="eng">Essential understandings</span></label><textarea data-plan="essential" rows="4"></textarea></div>
         <div class="field"><label class="f-label">예상 오개념·놓치기 쉬운 개념 <span class="eng">Missed concepts / misunderstandings</span></label><textarea data-plan="miscon" rows="4"></textarea></div>
       </div>
-      <h4 style="font-size:14px; font-weight:800; color:var(--navy); margin:10px 0 8px">탐구 질문 <span class="eng">Inquiry questions</span> <span class="mini-btns"><button class="btn btn-soft btn-sm" id="btnInqBank">💡 예시은행에서 채우기</button></span></h4>
+      <h4 style="font-size:14px; font-weight:800; color:var(--navy); margin:10px 0 8px">탐구 질문 <span class="eng">Inquiry questions</span> <span class="mini-btns"><button class="btn btn-soft btn-sm" id="btnInqBank"><svg class="i" aria-hidden="true"><use href="#i-bulb"/></svg> 예시은행에서 채우기</button></span></h4>
       <div class="grid3">
         <div class="field"><label class="f-label">사실적 (내용 기반)</label><textarea data-plan="inqF" rows="3"></textarea></div>
         <div class="field"><label class="f-label">개념적 (개념 기반)</label><textarea data-plan="inqC" rows="3"></textarea></div>
@@ -489,7 +491,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
   <!-- ═══════════ STEP 3 : 차시 수업안 ═══════════ -->
   <section class="step-panel" id="panel-lesson">
     <div class="page-head">
-      <h2>③ 차시 수업안 <span class="eng">Lesson Plan</span> <button class="btn btn-soft btn-sm" style="float:right" onclick="goAI('lesson')">🤖 AI로 상세 설계</button></h2>
+      <h2>③ 차시 수업안 <span class="eng">Lesson Plan</span> <button class="btn btn-soft btn-sm" style="float:right" onclick="goAI('lesson')"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> AI로 상세 설계</button></h2>
       <p>단원과 수업 유형을 고르면 도입–전개–정리 흐름의 수업안 초안을 만들어줍니다. 유닛 플래너의 탐구질문·ATL과 자동으로 연결됩니다.</p>
     </div>
 
@@ -509,7 +511,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
         <div class="field"><label class="f-label">이번 차시 소주제</label><input id="ls-sub" placeholder="예: 등비수열의 합"></div>
       </div>
       <div class="field"><label class="f-label">학생 특성 메모 (선택)</label><input id="ls-note" placeholder="예: 수준차 큼, 발표를 어려워하는 학생 다수"></div>
-      <button class="btn btn-primary" id="btnLsGen">✨ 수업안 초안 생성</button>
+      <button class="btn btn-primary" id="btnLsGen"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> 수업안 초안 생성</button>
     </div>
 
     <div class="card" id="lsResultCard" style="display:none">
@@ -527,8 +529,8 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
         <div class="field"><label class="f-label" id="lsPrepLabel">준비물·자료/테크</label><textarea id="ls-prep" rows="3"></textarea></div>
       </div>
       <div style="display:flex; gap:8px">
-        <button class="btn btn-primary btn-sm" id="btnLsSave">💾 차시 목록에 저장</button>
-        <button class="btn btn-ghost btn-sm" id="btnLsCopy">📋 텍스트 복사</button>
+        <button class="btn btn-primary btn-sm" id="btnLsSave"><svg class="i" aria-hidden="true"><use href="#i-save"/></svg> 차시 목록에 저장</button>
+        <button class="btn btn-ghost btn-sm" id="btnLsCopy"><svg class="i" aria-hidden="true"><use href="#i-clip"/></svg> 텍스트 복사</button>
       </div>
     </div>
 
@@ -560,7 +562,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
         <div class="field" id="ai-unitWrap"><label class="f-label">대상 단원</label><select id="ai-unitSel"></select></div>
         <div class="field" id="ai-extraWrap" style="display:none"><label class="f-label">추가 조건 (선택)</label><input id="ai-extra" placeholder="예: 3차시 분량, 모둠활동 중심"></div>
       </div>
-      <button class="btn btn-primary" id="btnAiGen">🤖 프롬프트 조립하기</button>
+      <button class="btn btn-primary" id="btnAiGen"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> 프롬프트 조립하기</button>
       <div class="callout warn" id="aiFbWarn" style="display:none">
         <b>주의 — 이 프롬프트에는 학급의 점수·메모가 담깁니다.</b> 복사해서 claude.ai 등 외부 AI에 붙여넣는 순간, 그 내용은 선생님 브라우저 밖으로 나갑니다.
         붙여넣기 전에 ① 학생이 전원 익명 라벨인지 ② 메모·피드백에 이름·식별 정보가 없는지 확인하세요. (학교명·교사명은 이 프롬프트에 넣지 않습니다.)
@@ -570,7 +572,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
     </div>
 
     <div class="card" id="aiResultCard" style="display:none">
-      <h3><span class="chip">완성된 프롬프트</span><button class="btn btn-primary btn-sm" id="btnAiCopy" style="margin-left:auto">📋 전체 복사</button></h3>
+      <h3><span class="chip">완성된 프롬프트</span><button class="btn btn-primary btn-sm" id="btnAiCopy" style="margin-left:auto"><svg class="i" aria-hidden="true"><use href="#i-clip"/></svg> 전체 복사</button></h3>
       <div class="prompt-box" id="aiPromptBox"></div>
     </div>
   </section>
@@ -594,7 +596,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
       <div class="callout info"><b>파일을 선택하거나 이 창에 끌어다 놓으면 자동으로 분석됩니다</b> — 공식 IB 코스아웃라인 양식(영어/한국어)은 단원·시수·평가·연계 섹션까지 정밀 인식하고, 일반 표 형식 문서도 최대한 인식합니다. 인식 결과를 확인하고 <b>「이대로 불러오기」</b> 한 번이면 끝. AI 프롬프트는 인식이 어긋날 때 쓰는 보조 수단입니다.<span id="im-frameNote"></span></div>
       <div class="callout warn" style="font-size:12.5px">파일 선택이 반응하지 않으면: ① 좌측 상단 버전이 <b>v0.4</b> 이상인지 확인(구버전 파일은 .docx 미지원) ② 파일을 이 창에 드래그해서 놓기 ③ Word에서 내용을 복사해 아래 칸에 붙여넣기 — 셋 중 하나면 됩니다.</div>
       <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px">
-        <button class="btn btn-primary" id="im-btnFile">📄 파일 선택 (.docx / .txt / .md / .json)</button>
+        <button class="btn btn-primary" id="im-btnFile"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg> 파일 선택 (.docx / .txt / .md / .json)</button>
       </div>
       <div class="field"><label class="f-label">또는 문서 내용 붙여넣기 (Word에서 Ctrl+A → Ctrl+C → 여기에 Ctrl+V)</label><textarea id="im-paste" rows="5" placeholder="기존 코스아웃라인 내용을 통째로 붙여넣으세요 (한국어/영어 모두 가능)"></textarea></div>
       <div id="im-status" class="hint"></div>
@@ -602,14 +604,14 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
       <details class="sub-picker" style="margin-top:10px">
         <summary>고급 — 자동 인식이 실패하는 특수한 문서일 때 (AI 보조)</summary>
         <div style="display:flex; gap:8px; flex-wrap:wrap; margin:10px 0 4px">
-          <button class="btn btn-soft btn-sm" id="im-btnConvert">🤖 AI 변환 프롬프트</button>
-          <button class="btn btn-soft btn-sm" id="im-btnReview">🔍 AI 검토 프롬프트</button>
-          <button class="btn btn-primary btn-sm" id="im-btnCopy" style="display:none">📋 프롬프트 복사</button>
+          <button class="btn btn-soft btn-sm" id="im-btnConvert"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> AI 변환 프롬프트</button>
+          <button class="btn btn-soft btn-sm" id="im-btnReview"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg> AI 검토 프롬프트</button>
+          <button class="btn btn-primary btn-sm" id="im-btnCopy" style="display:none"><svg class="i" aria-hidden="true"><use href="#i-clip"/></svg> 프롬프트 복사</button>
         </div>
         <div class="prompt-box" id="im-promptBox" style="display:none; max-height:240px; margin-top:6px"></div>
         <div class="field" style="margin-top:10px"><label class="f-label">AI가 돌려준 JSON 붙여넣기 → 적용</label>
           <textarea id="im-jsonIn" rows="3" placeholder='JSON 코드블록을 통째로 붙여넣어도 됩니다'></textarea>
-          <button class="btn btn-primary btn-sm" id="im-btnApply" style="margin-top:8px">✅ 적용하기</button>
+          <button class="btn btn-primary btn-sm" id="im-btnApply" style="margin-top:8px"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> 적용하기</button>
         </div>
       </details>
     </div>
@@ -627,21 +629,21 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
     <div class="card">
       <h3><span class="chip">문서로 내보내기</span>Word / 인쇄·PDF</h3>
       <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px">
-        <button class="btn btn-primary" id="btnDocOutline">📝 코스 아웃라인 → Word</button>
-        <button class="btn btn-ghost" id="btnPrintOutline">🖨️ 코스 아웃라인 인쇄·PDF</button>
+        <button class="btn btn-primary" id="btnDocOutline"><svg class="i" aria-hidden="true"><use href="#i-filepen"/></svg> 코스 아웃라인 → Word</button>
+        <button class="btn btn-ghost" id="btnPrintOutline"><svg class="i" aria-hidden="true"><use href="#i-print"/></svg> 코스 아웃라인 인쇄·PDF</button>
       </div>
       <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin-bottom:8px">
         <select id="pr-unitSel" style="width:auto; min-width:220px"></select>
-        <button class="btn btn-primary" id="btnDocUnit">📝 유닛 플래너 → Word</button>
-        <button class="btn btn-ghost" id="btnPrintUnit">🖨️ 인쇄·PDF</button>
+        <button class="btn btn-primary" id="btnDocUnit"><svg class="i" aria-hidden="true"><use href="#i-filepen"/></svg> 유닛 플래너 → Word</button>
+        <button class="btn btn-ghost" id="btnPrintUnit"><svg class="i" aria-hidden="true"><use href="#i-print"/></svg> 인쇄·PDF</button>
       </div>
       <p class="hint">Word 저장은 <b>.docx 형식</b>(Word·한글·구글 문서에서 열림), 인쇄에서 'PDF로 저장'을 선택하면 PDF가 됩니다. IB 제출 양식과 유사한 표 형식입니다.</p>
     </div>
     <div class="card">
       <h3><span class="chip">마크다운</span>다른 문서로 옮기기</h3>
       <div style="display:flex; gap:8px; flex-wrap:wrap">
-        <button class="btn btn-ghost" id="btnMdOutline">📄 아웃라인 마크다운 복사</button>
-        <button class="btn btn-ghost" id="btnMdUnit">📄 유닛 플래너 마크다운 복사</button>
+        <button class="btn btn-ghost" id="btnMdOutline"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg> 아웃라인 마크다운 복사</button>
+        <button class="btn btn-ghost" id="btnMdUnit"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg> 유닛 플래너 마크다운 복사</button>
       </div>
     </div>
     <div class="card">
@@ -649,8 +651,8 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
       <div class="callout warn">이 프로토타입은 서버가 없어 <b>새로고침하면 입력 내용이 사라집니다.</b> 작업을 마칠 때마다 작업 파일(.json)로 저장해 두고, 다음에 '이어서 작업'으로 여세요. (정식 버전: 자동 클라우드 저장)</div>
       <div class="callout info" style="font-size:12.5px"><b>두 가지 저장을 구분하세요.</b> <b>작업 파일(.json)</b>은 이 도구가 다시 읽어 이어서 작업하는 용도라 Word로는 열리지 않습니다. 사람이 읽고 제출할 문서는 위의 <b>Word(.docx)·PDF 내보내기</b>를 쓰세요.</div>
       <div style="display:flex; gap:8px; flex-wrap:wrap">
-        <button class="btn btn-primary" id="btnSaveJson2">💾 JSON으로 저장</button>
-        <button class="btn btn-ghost" id="btnLoadJson2">📂 JSON 불러오기</button>
+        <button class="btn btn-primary" id="btnSaveJson2"><svg class="i" aria-hidden="true"><use href="#i-save"/></svg> JSON으로 저장</button>
+        <button class="btn btn-ghost" id="btnLoadJson2"><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg> JSON 불러오기</button>
       </div>
     </div>
     </div>
@@ -686,12 +688,12 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
         <div class="field"><label class="f-label">시험 형식</label><select id="pp-style"></select></div>
         <div class="field"><label class="f-label">추가 조건 (선택)</label><input id="pp-extra" placeholder="예: 계산기 없이 풀 수 있게, 이월 채점 문항 1개 포함"></div>
       </div>
-      <button class="btn btn-primary btn-sm" onclick="goPaperAI()">🤖 문제지 생성 프롬프트 만들기</button>
+      <button class="btn btn-primary btn-sm" onclick="goPaperAI()"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> 문제지 생성 프롬프트 만들기</button>
       <details class="sub-picker" style="margin-top:12px">
         <summary>AI가 만든 결과를 여기에 붙여넣기 →</summary>
         <p class="hint" style="margin:8px 0">claude.ai가 준 <b>JSON 블록을 통째로</b> 붙여넣고 「문제지로 저장」을 누르세요. 앞뒤 설명 문장이 섞여 있어도 괜찮습니다.</p>
         <textarea id="pp-paste" rows="5" placeholder='{"title":"...","items":[{"no":"1","text":"...","marks":6,"topic":"...","ms":[{"code":"M1","label":"...","pts":1}]}]}'></textarea>
-        <button class="btn btn-primary btn-sm" style="margin-top:8px" onclick="savePaperFromPaste()">📥 문제지로 저장</button>
+        <button class="btn btn-primary btn-sm" style="margin-top:8px" onclick="savePaperFromPaste()"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg> 문제지로 저장</button>
         <span id="pp-parseNote" class="hint" style="margin-left:8px"></span>
       </details>
       <div id="paperList" style="margin-top:14px"></div>
@@ -705,7 +707,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
         <div class="field"><label class="f-label">대상 단원 (선택)</label><select id="qfUnit"></select></div>
         <div class="field"><label class="f-label">문항 수</label><input id="qfCount" type="number" value="8" min="1" max="30"></div>
       </div>
-      <button class="btn btn-primary btn-sm" onclick="exportExamDoc()">📝 문항 틀 → Word</button>
+      <button class="btn btn-primary btn-sm" onclick="exportExamDoc()"><svg class="i" aria-hidden="true"><use href="#i-filepen"/></svg> 문항 틀 → Word</button>
       <p class="hint" style="margin-top:8px">더 필요한 평가 도구가 있으면 <a href="mailto:whitesky0143@gmail.com?subject=%5BIB%ED%8B%B0%EC%B2%98%EC%8A%A4%5D%20%ED%8F%89%EA%B0%80%20%EB%8F%84%EA%B5%AC%20%EC%9A%94%EC%B2%AD" target="_blank" rel="noopener" style="color:var(--blue); font-weight:700">이메일</a>로 알려주세요.</p>
     </div>
   </section>
@@ -713,7 +715,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
   <!-- ═══════════ STEP 5 : 채점·피드백 ═══════════ -->
   <section class="step-panel" id="panel-grading">
     <div class="page-head">
-      <h2>⑤ 채점·피드백 <span class="eng">Marking &amp; Feedback</span> <button class="btn btn-soft btn-sm" style="float:right" onclick="goAI('feedback')">🤖 피드백 다듬기 프롬프트</button></h2>
+      <h2>⑤ 채점·피드백 <span class="eng">Marking &amp; Feedback</span> <button class="btn btn-soft btn-sm" style="float:right" onclick="goAI('feedback')"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> 피드백 다듬기 프롬프트</button></h2>
       <p>준거별로 점수를 넣으면 학급 프로파일과 피드백지가 만들어집니다. 평가 하나당 「채점표」 한 장을 만들어 쓰세요.</p>
     </div>
     <div class="callout warn">
@@ -765,7 +767,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
     <div class="card">
       <h3><span class="chip">정리</span>채점 데이터 관리</h3>
       <p class="hint" style="margin-bottom:8px">학년도가 끝나 파일을 넘겨줄 때, 점수·메모만 지우고 수업 설계는 남길 수 있습니다.</p>
-      <button class="btn btn-danger btn-sm" onclick="clearGrading()">🗑 채점 데이터 전체 비우기</button>
+      <button class="btn btn-danger btn-sm" onclick="clearGrading()"><svg class="i" aria-hidden="true"><use href="#i-trash"/></svg> 채점 데이터 전체 비우기</button>
     </div>
     </div>
 
@@ -775,7 +777,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
       <div style="margin-bottom:10px"><select id="grSheetSel" style="width:auto; min-width:260px" onchange="pickSheet(this.value)"></select></div>
       <div id="grProgress"></div>
       <div id="grGridWrap" style="overflow-x:auto"></div>
-      <p class="hint" style="margin-top:8px">Enter(또는 ↓)로 같은 준거의 다음 학생으로 이동합니다. 📝를 누르면 준거별 근거 메모 칸이 열립니다 — IB 조정(moderation) 표본 제출에 대비해 점수 근거를 남겨 두세요.</p>
+      <p class="hint" style="margin-top:8px">Enter(또는 ↓)로 같은 준거의 다음 학생으로 이동합니다. 메모 버튼을 누르면 준거별 근거 메모 칸이 열립니다 — IB 조정(moderation) 표본 제출에 대비해 점수 근거를 남겨 두세요.</p>
       <div class="callout info" style="font-size:12.5px">7등급·A~E 환산은 제공하지 않습니다. 등급 경계는 시험 세션마다 IB가 새로 정하므로 어떤 환산표도 정확할 수 없고, 잘못된 기대만 만듭니다. 이 화면은 원점수와 달성률까지만 보여줍니다.</div>
     </div>
     </div>
@@ -818,7 +820,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
       </div>
       <div id="aigFileList"></div>
       <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:8px">
-        <button class="btn btn-primary btn-sm" id="aigRunBtn" onclick="runAiGrading()">⚡ AI로 채점</button>
+        <button class="btn btn-primary btn-sm" id="aigRunBtn" onclick="runAiGrading()"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg> AI로 채점</button>
         <button class="btn btn-ghost btn-sm" id="aigStopBtn" style="display:none" onclick="aigUI.abort=true; this.textContent='중단 중…'">중단</button>
         <span id="aigQuota" class="hint" style="margin:0"></span>
       </div>
@@ -827,9 +829,9 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
     <div class="card">
       <h3><span class="chip">B</span>직접 — 프롬프트 복사 → claude.ai → 결과 붙여넣기 <span class="eng">no server</span></h3>
       <p class="hint" style="margin-bottom:8px">서버를 거치지 않습니다. 접근 코드가 없거나, 직접 대화하면서 채점하고 싶을 때 쓰세요.</p>
-      <button class="btn btn-primary btn-sm" onclick="buildAiGradingPrompt()">🤖 채점 프롬프트 만들기</button>
+      <button class="btn btn-primary btn-sm" onclick="buildAiGradingPrompt()"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> 채점 프롬프트 만들기</button>
       <div id="aigPromptCard" style="display:none">
-        <div style="display:flex; align-items:center; margin:8px 0 6px"><b style="font-size:13px">완성된 프롬프트</b><button class="btn btn-primary btn-sm" style="margin-left:auto" onclick="copyAiGradingPrompt()">📋 전체 복사</button></div>
+        <div style="display:flex; align-items:center; margin:8px 0 6px"><b style="font-size:13px">완성된 프롬프트</b><button class="btn btn-primary btn-sm" style="margin-left:auto" onclick="copyAiGradingPrompt()"><svg class="i" aria-hidden="true"><use href="#i-clip"/></svg> 전체 복사</button></div>
         <div class="prompt-box" id="aigPromptBox"></div>
         <p class="hint" style="margin-top:6px">복사한 뒤 claude.ai 대화에 붙여넣고, <b>같은 대화에 답안 스캔을 첨부</b>하세요. 여러 학생 분량을 한 번에 첨부해도 됩니다(쪽 상단 번호 칸으로 구분).</p>
       </div>
@@ -851,7 +853,7 @@ details.gloss p{font-size:13.5px; color:var(--ink2); margin-top:7px}
     </div>
     <div class="card">
       <h3><span class="chip">이 도구의 사용 순서</span></h3>
-      <div class="callout good">상단에서 <b>과목·과정·레벨</b>을 고르고 → <b>① 코스 아웃라인</b>의 「단원 구성」 탭에서 '공식 토픽으로 자동 구성' → <b>② 유닛 플래너</b>에서 단원별 '초안 자동 생성' 후 다듬기 → <b>③ 차시 수업안</b> 생성 → <b>④ 평가 설계</b>에서 평가 지도·루브릭을 확인하고 <b>예시 문제지</b>를 만들어 답안지·마크스킴을 뽑기 → 수업이 끝나면 <b>⑤ 채점·피드백</b>에서 점수 입력(스캔 답안은 <b>AI 채점 베타</b>로 판정을 받아 반영 가능)·학급 프로파일·문항 분석·피드백지 → 도구의 <b>가져오기·내보내기</b>에서 점검 후 Word/PDF 출력. 진행 상황은 <b>🏠 진행 현황</b>에서 한눈에, 각 단계의 🤖 버튼으로 AI 정교화. 처음이라면 상단 <b>'샘플 불러오기'</b>로 완성 예시를 먼저 보세요.</div>
+      <div class="callout good">상단에서 <b>과목·과정·레벨</b>을 고르고 → <b>① 코스 아웃라인</b>의 「단원 구성」 탭에서 '공식 토픽으로 자동 구성' → <b>② 유닛 플래너</b>에서 단원별 '초안 자동 생성' 후 다듬기 → <b>③ 차시 수업안</b> 생성 → <b>④ 평가 설계</b>에서 평가 지도·루브릭을 확인하고 <b>예시 문제지</b>를 만들어 답안지·마크스킴을 뽑기 → 수업이 끝나면 <b>⑤ 채점·피드백</b>에서 점수 입력(스캔 답안은 <b>AI 채점 베타</b>로 판정을 받아 반영 가능)·학급 프로파일·문항 분석·피드백지 → 도구의 <b>가져오기·내보내기</b>에서 점검 후 Word/PDF 출력. 진행 상황은 <b><svg class="i" aria-hidden="true"><use href="#i-home"/></svg> 진행 현황</b>에서 한눈에, 각 단계의 「AI로」 버튼으로 AI 정교화. 처음이라면 상단 <b>'샘플 불러오기'</b>로 완성 예시를 먼저 보세요.</div>
       <div class="callout warn" style="font-size:12.5px">⑤ 채점·피드백은 <b>학생을 번호·가명(익명 라벨)로만</b> 다룹니다. 점수·메모는 서버로 전송되지 않지만 저장(JSON) 파일에는 함께 담기므로, 파일 공유 시 학급 평가 자료임을 유의하세요. 여기 점수는 <b>교사의 가채점</b>이며 7등급 환산은 제공하지 않습니다.</div>
     </div>
     <div class="card">
@@ -2016,7 +2018,7 @@ function showParsePreview(parsed,srcName){
   const switching=parsed.meta.subject!==state.meta.subject;
   const rows=us.map(u=>`<tr><td><span class="badge ${u.year===2?'b-green':'b-blue'}">Y${u.year}</span></td><td>${esc(u.title)}</td><td class="num-cell">${u.hours}${hu==='교시'?'교시':'h'}</td><td style="color:#64748b">${esc(u.topic==='T'?tnP('T'):'T'+u.topic+'. '+tnP(u.topic))}</td><td class="num-cell">${u.subs.length}</td></tr>`).join('');
   box.innerHTML=`
-    <div class="callout good" style="margin-top:10px"><b>✅ 자동 인식 완료</b> — ${esc(srcName||'붙여넣은 내용')} · ${parsed._info.officialForm?'공식 IB 양식으로 인식됨':'일반 표 형식으로 인식됨(정확도 확인 필요)'}${switching?`<br><b>📌 이 문서는 「${esc(pkP.short)}」 아웃라인으로 인식되었습니다.</b> 불러오면 도구가 ${esc(pkP.short)} 모드로 전환되고 토픽 이름이 그 과목 기준으로 붙습니다. (다른 과목이 맞다면 상단에서 과목을 먼저 고른 뒤 다시 가져오세요)`:''}</div>
+    <div class="callout good" style="margin-top:10px"><b><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> 자동 인식 완료</b> — ${esc(srcName||'붙여넣은 내용')} · ${parsed._info.officialForm?'공식 IB 양식으로 인식됨':'일반 표 형식으로 인식됨(정확도 확인 필요)'}${switching?`<br><b>📌 이 문서는 「${esc(pkP.short)}」 아웃라인으로 인식되었습니다.</b> 불러오면 도구가 ${esc(pkP.short)} 모드로 전환되고 토픽 이름이 그 과목 기준으로 붙습니다. (다른 과목이 맞다면 상단에서 과목을 먼저 고른 뒤 다시 가져오세요)`:''}</div>
     <table class="tbl" style="margin-bottom:8px">
       <tr><th>과목/레벨</th><td>${esc(pkP.short)} — ${esc(courseP.name)} · <b>${parsed.meta.level}</b></td><th>학교/교사</th><td>${esc(parsed.meta.school||'—')} / ${esc(parsed.meta.teacher||'—')}</td></tr>
       <tr><th>수업</th><td>1교시 ${parsed.meta.lessonMin}분 · 주당 ${parsed.meta.perWeek}회 · ${hu} 단위</td><th>문서 언어</th><td>${parsed.meta.docLang}</td></tr>
@@ -2027,7 +2029,7 @@ function showParsePreview(parsed,srcName){
       <table class="tbl"><tr><th></th><th>단원</th><th style="text-align:right">시수</th><th>토픽(자동 추정)</th><th style="text-align:right">내용 수</th></tr>${rows}</table>
     </div>
     <div style="display:flex; gap:8px; flex-wrap:wrap">
-      <button class="btn btn-primary" id="im-btnApplyParsed">✅ 이대로 불러오기</button>
+      <button class="btn btn-primary" id="im-btnApplyParsed"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> 이대로 불러오기</button>
       <button class="btn btn-ghost btn-sm" id="im-btnDiscard">취소</button>
     </div>
     <p class="hint" style="margin-top:6px">토픽 추정이나 시수가 어긋난 부분은 불러온 뒤 ① 코스 아웃라인에서 바로 고칠 수 있습니다.</p>`;
@@ -2285,11 +2287,11 @@ function renderAssessMap(){
     if(pk2.iaCrit){
       rb.innerHTML=`<p class="hint" style="margin-bottom:8px">${esc(pk2.iaCritLabel||'IA 준거')} 기반의 채점표 틀입니다. <b>수준 기술은 빈칸</b>으로 나갑니다 — 공식 가이드의 채점 기준과 대조해 선생님이 직접 채우세요(원문 복제 금지 원칙).</p>
       <table class="tbl"><tr><th>기준</th><th style="width:10%">만점</th><th>수준 기술 (직접 작성)</th><th style="width:10%">점수</th></tr>${pk2.iaCrit.map(x=>`<tr><td><b>${esc(x[0])}</b></td><td class="num-cell">${x[1]}</td><td style="color:#cbd5e1">(공식 가이드 대조 후 작성)</td><td></td></tr>`).join('')}<tr><td><b>합계</b></td><td class="num-cell"><b>${pk2.iaCrit.reduce((a,x)=>a+x[1],0)}</b></td><td></td><td></td></tr></table>
-      <button class="btn btn-primary btn-sm" style="margin-top:10px" onclick="exportRubricDoc()">📝 루브릭 틀 → Word</button>
+      <button class="btn btn-primary btn-sm" style="margin-top:10px" onclick="exportRubricDoc()"><svg class="i" aria-hidden="true"><use href="#i-filepen"/></svg> 루브릭 틀 → Word</button>
       <button class="btn btn-soft btn-sm" style="margin-top:10px" onclick="showStep('grading','setup')">⑤ 이 준거로 채점 시작 ›</button>`;
     } else {
       rb.innerHTML=`<p class="hint" style="margin-bottom:8px">이 과목의 내부평가는 준거표 없이 <b>총체적 채점</b>입니다(${esc(CUR().name)} — 10점). 총점 기준의 기록표 틀을 내보낼 수 있습니다.</p>
-      <button class="btn btn-primary btn-sm" onclick="exportRubricDoc()">📝 채점 기록표 틀 → Word</button>
+      <button class="btn btn-primary btn-sm" onclick="exportRubricDoc()"><svg class="i" aria-hidden="true"><use href="#i-filepen"/></svg> 채점 기록표 틀 → Word</button>
       <button class="btn btn-soft btn-sm" onclick="showStep('grading','setup')">⑤ 채점 시작 ›</button>`;
     }
   }
@@ -2671,7 +2673,7 @@ function renderScoreGrid(){
       <p class="hint" style="margin:0">메모는 피드백지에 함께 인쇄되고, IB 조정(moderation) 표본 제출 시 점수 근거로 쓸 수 있습니다.</p></td></tr>`:'';
     return `<tr data-sid="${stu.id}"><td style="position:sticky; left:0; background:#fff; font-weight:700">${esc(stu.label)}${looksLikeName(stu.label)?' <span class="badge b-amber">실명?</span>':''}</td>
       ${cells}<td class="num-cell" data-sum="${stu.id}" style="font-weight:700; white-space:nowrap">${sumTxt}</td>
-      <td><button class="btn btn-ghost btn-sm" style="padding:3px 7px" onclick="toggleMemo('${stu.id}')" title="근거 메모">📝${hasMemo?' <span class="badge b-blue" style="padding:0 4px">•</span>':''}</button></td></tr>${memoRow}`;
+      <td><button class="btn btn-ghost btn-sm" style="padding:3px 7px" onclick="toggleMemo('${stu.id}')" title="근거 메모"><svg class="i" aria-hidden="true"><use href="#i-filepen"/></svg>${hasMemo?' <span class="badge b-blue" style="padding:0 4px">•</span>':''}</button></td></tr>${memoRow}`;
   }).join('');
   wrap.innerHTML=`<table class="tbl" style="min-width:${300+s.crit.length*96}px"><tr><th style="position:sticky; left:0; background:#f1f5f9">학생</th>
     ${s.crit.map(c=>`<th style="text-align:right; white-space:normal; max-width:110px" title="${esc(c[0])}">${esc(critShort(c[0]))}<br><span style="font-weight:600; color:#94a3b8">/${c[1]}</span></th>`).join('')}
@@ -2760,7 +2762,7 @@ function renderClassProfile(){
   const gap=(weak&&strong)? strong.rate-weak.rate : 0;
   const gapNote = rated.length<2 ? ''
     : !enough ? `<div class="callout warn" style="font-size:12.5px">아직 <b>${st.complete}명</b>만 채점을 마쳐 학급 경향을 말하기는 이릅니다. 더 채점하면 약한 준거를 짚어 드립니다.</div>`
-    : gap>=0.15 ? `<div class="callout info">⚠️ 현재 채점을 마친 ${st.complete}명 기준으로는 <b>「${esc(weak.name)}」</b>(${Math.round(weak.rate*100)}%)의 달성률이 가장 낮고, 💪 <b>「${esc(strong.name)}」</b>(${Math.round(strong.rate*100)}%)이 가장 높습니다. ③ 차시 수업안에서 낮은 준거를 겨냥한 활동을 보강해 보세요.
+    : gap>=0.15 ? `<div class="callout info">⚠️ 현재 채점을 마친 ${st.complete}명 기준으로는 <b>「${esc(weak.name)}」</b>(${Math.round(weak.rate*100)}%)의 달성률이 가장 낮고, <b>「${esc(strong.name)}」</b>(${Math.round(strong.rate*100)}%)이 가장 높습니다. ③ 차시 수업안에서 낮은 준거를 겨냥한 활동을 보강해 보세요.
       <button class="btn btn-soft btn-sm" style="margin-left:6px" onclick="showStep('lesson')">③ 차시 수업안으로 ›</button></div>`
     : `<div class="callout good">준거별 달성률이 고르게 나왔습니다 — 특별히 뒤처지는 준거가 보이지 않습니다.</div>`;
   const bars=avgs.map(a=>{
@@ -2779,7 +2781,7 @@ function renderClassProfile(){
   const labels=['0~20%','20~40%','40~60%','60~80%','80~100%'];
   const dist=`<div style="display:flex; align-items:flex-end; gap:10px; height:120px; padding:0 4px">`+
     buckets.map((b,i)=>`<div style="flex:1; text-align:center"><div style="font-size:12px; font-weight:800; color:var(--navy); margin-bottom:3px">${b||''}</div>
-      <div style="height:${Math.round(b/bmax*80)}px; min-height:${b?4:0}px; background:linear-gradient(180deg,var(--blue),var(--teal)); border-radius:6px 6px 0 0"></div>
+      <div style="height:${Math.round(b/bmax*80)}px; min-height:${b?4:0}px; background:var(--blue); border-radius:6px 6px 0 0"></div>
       <div style="font-size:10.5px; color:#94a3b8; margin-top:4px">${labels[i]}</div></div>`).join('')+`</div>`;
   const iaCheck=(s.kind==='ia')? `<div class="card"><h3><span class="chip">제출 대비</span>조정(moderation) 준비 점검</h3>
     <div style="font-size:13.5px; line-height:1.9">
@@ -2800,7 +2802,7 @@ function renderClassProfile(){
   </div>
   ${iaCheck}
   <div class="card"><h3><span class="chip">내보내기</span>학급 프로파일 문서</h3>
-    <button class="btn btn-primary btn-sm" onclick="exportProfileDoc()">📊 학급 프로파일 → Word</button>
+    <button class="btn btn-primary btn-sm" onclick="exportProfileDoc()"><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg> 학급 프로파일 → Word</button>
     <p class="hint" style="margin-top:8px">학생은 선생님이 지정한 라벨로 표기됩니다(번호·가명 권장). 조정 전 가채점 기준의 참고 자료입니다.</p>
   </div>`;
 }
@@ -2991,8 +2993,8 @@ function renderPapers(){
         ${ft?'<span class="badge b-green" title="앞 답이 뒤로 이어지는 이월 채점 마크가 있습니다">이월 채점 포함</span>':''}
         ${w.length?`<span class="badge b-amber" title="${esc(w.join(' / '))}">확인 ${w.length}</span>`:''}
         <span class="sp">
-          <button class="btn btn-soft btn-sm" onclick="exportPaperDoc('${pp.id}')">📝 답안지</button>
-          <button class="btn btn-soft btn-sm" onclick="exportPaperMsDoc('${pp.id}')">📋 마크스킴</button>
+          <button class="btn btn-soft btn-sm" onclick="exportPaperDoc('${pp.id}')"><svg class="i" aria-hidden="true"><use href="#i-filepen"/></svg> 답안지</button>
+          <button class="btn btn-soft btn-sm" onclick="exportPaperMsDoc('${pp.id}')"><svg class="i" aria-hidden="true"><use href="#i-clip"/></svg> 마크스킴</button>
           <button class="btn btn-primary btn-sm" onclick="sheetFromPaper('${pp.id}')">⑤ 채점표로 →</button>
           <button class="btn btn-danger btn-sm" onclick="delPaper('${pp.id}')">삭제</button>
         </span>
@@ -3242,8 +3244,8 @@ function renderAigPreview(){
   const nApply=p.rows.filter(r=>r.sid).length;
   box.innerHTML=`${p.issues.length? `<div class="callout warn" style="font-size:12.5px"><b>확인할 것 ${p.issues.length}건</b><br>${p.issues.map(esc).join('<br>')}</div>`:''}
     <div style="overflow-x:auto"><table class="tbl" style="min-width:${340+s.crit.length*76}px">${head}${rows}</table></div>
-    <div class="callout info" style="font-size:12.5px">여기 있는 것은 <b>제안 점수</b>입니다. 「확인」 문항은 점수를 쓰지 않고 판정 근거만 메모(📝)로 남기므로, 반영 후 <b>2. 점수 입력</b>에서 답안을 직접 보고 채우세요. 반영은 상단 <b>되돌리기</b>로 복구할 수 있습니다.</div>
-    <button class="btn btn-primary" onclick="applyAiGrading()">✅ 채점표에 반영 (${nApply}명)</button>`;
+    <div class="callout info" style="font-size:12.5px">여기 있는 것은 <b>제안 점수</b>입니다. 「확인」 문항은 점수를 쓰지 않고 판정 근거만 메모로 남기므로, 반영 후 <b>2. 점수 입력</b>에서 답안을 직접 보고 채우세요. 반영은 상단 <b>되돌리기</b>로 복구할 수 있습니다.</div>
+    <button class="btn btn-primary" onclick="applyAiGrading()"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> 채점표에 반영 (${nApply}명)</button>`;
 }
 
 function applyAiGrading(){
@@ -3275,7 +3277,7 @@ function applyAiGrading(){
   s.aiAssist={date:new Date().toISOString().slice(0,10), students:rows.length};
   aigUI.parsed=null; const ta=$('#aigPaste'); if(ta) ta.value='';
   renderGradingUI(); showTab('grading','input');
-  toast(`반영했습니다 — 점수 ${nScore}칸${nHold?`, 교사 확인 필요 ${nHold}칸(근거는 📝 메모에)`:''}. 최종 확정은 선생님 몫입니다.`);
+  toast(`반영했습니다 — 점수 ${nScore}칸${nHold?`, 교사 확인 필요 ${nHold}칸(근거는 메모 칸에)`:''}. 최종 확정은 선생님 몫입니다.`);
 }
 
 
@@ -3440,7 +3442,7 @@ function itemAnalysisHtml(s,st,pickSel){
     <div style="overflow-x:auto"><table class="tbl" style="min-width:640px"><tr><th>문항</th><th style="text-align:right">평균</th><th>정답률</th><th style="text-align:right">%</th><th>물은 내용 (직접 입력)</th></tr>${rows}</table></div>
     ${weakLine?`<div class="callout warn" style="margin-top:10px">가장 낮은 문항: ${weakLine}<br>이 문항들이 물은 내용을 <b>③ 차시 수업안</b>에서 다시 다루면 가장 효과가 큽니다.
       <button class="btn btn-soft btn-sm" style="margin-left:6px" onclick="showStep('lesson')">③ 차시 수업안으로 ›</button></div>`:''}
-    <button class="btn btn-primary btn-sm" style="margin-top:10px" onclick="exportItemDoc()">📊 문항 분석표 → Word</button>
+    <button class="btn btn-primary btn-sm" style="margin-top:10px" onclick="exportItemDoc()"><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg> 문항 분석표 → Word</button>
   </div>`;
 }
 function exportItemDoc(){
@@ -3548,20 +3550,20 @@ function renderFeedbackTab(){
       <textarea data-fb-sid="${stu.id}" placeholder="피드백 문장 — 위의 「전체 초안 생성」을 누르거나 직접 쓰세요" style="min-height:110px">${esc(fb)}</textarea>
       <div style="display:flex; gap:6px; margin-top:6px; flex-wrap:wrap">
         <button class="btn btn-ghost btn-sm" onclick="redraftOne('${stu.id}')">이 학생 초안 다시 만들기</button>
-        <button class="btn btn-soft btn-sm" onclick="exportFeedbackDoc('${stu.id}')">📝 이 학생만 → Word</button>
+        <button class="btn btn-soft btn-sm" onclick="exportFeedbackDoc('${stu.id}')"><svg class="i" aria-hidden="true"><use href="#i-filepen"/></svg> 이 학생만 → Word</button>
       </div></details>`;
   }).join('');
   el.innerHTML=`<div class="card"><h3><span class="chip">피드백</span>학생별 피드백 문장</h3>${pickSel}
     <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px">
       <button class="btn btn-primary btn-sm" onclick="makeAllDrafts()">✍️ 전체 초안 생성 (빈 칸만)</button>
-      <button class="btn btn-soft btn-sm" onclick="goAI('feedback')">🤖 AI로 다듬기 프롬프트</button>
+      <button class="btn btn-soft btn-sm" onclick="goAI('feedback')"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> AI로 다듬기 프롬프트</button>
     </div>
     <div class="callout info" style="font-size:12.5px">초안은 점수 구간에 맞춰 자동 조립한 <b>출발점</b>입니다 — 반드시 선생님이 읽고 고쳐서 내보내세요. 준거별 근거 메모를 써 두면 초안에 함께 들어갑니다.</div>
     ${items}
   </div>
   <div class="card"><h3><span class="chip">내보내기</span>피드백지 출력</h3>
     <label style="display:flex; align-items:center; gap:7px; font-size:13px; color:var(--ink2); margin-bottom:10px"><input type="checkbox" id="gr-noMemo" style="width:auto; accent-color:var(--blue)"> 준거별 <b>근거 메모 칸을 빼고</b> 인쇄 (메모를 조정·기록용으로만 쓸 때) — 피드백 문장 안에 메모를 인용해 두었다면 그 문장은 그대로 나갑니다</label>
-    <button class="btn btn-primary btn-sm" onclick="exportFeedbackDoc()">📝 피드백지 전체 → Word</button>
+    <button class="btn btn-primary btn-sm" onclick="exportFeedbackDoc()"><svg class="i" aria-hidden="true"><use href="#i-filepen"/></svg> 피드백지 전체 → Word</button>
     <p class="hint" style="margin-top:8px">학생 1명당 1쪽으로 나옵니다. 학생 라벨이 그대로 인쇄되며, 「선생님의 가채점이며 최종 IB 성적이 아니다」라는 안내가 함께 나갑니다. 근거 메모를 켜 두면 학생도 그 내용을 읽게 됩니다.</p>
   </div>`;
 }
@@ -3652,7 +3654,7 @@ function renderHomeBoard(){
   const el=$('#homeBoard'); if(!el) return;
   const u=state.outline.units;
   if(!u.length){
-    el.innerHTML=`<div class="empty-note">아직 단원이 없습니다. ① 코스 아웃라인에서 「공식 토픽으로 단원 자동 구성」을 누르면 이 격자가 채워집니다.<br><br><button class="btn btn-primary btn-sm" onclick="showStep('course')">① 코스 아웃라인으로 →</button> <button class="btn btn-ghost btn-sm" onclick="document.getElementById('btnSample').onclick()">✨ 샘플로 구경하기</button></div>`;
+    el.innerHTML=`<div class="empty-note">아직 단원이 없습니다. ① 코스 아웃라인에서 「공식 토픽으로 단원 자동 구성」을 누르면 이 격자가 채워집니다.<br><br><button class="btn btn-primary btn-sm" onclick="showStep('course')">① 코스 아웃라인으로 →</button> <button class="btn btn-ghost btn-sm" onclick="document.getElementById('btnSample').onclick()"><svg class="i" aria-hidden="true"><use href="#i-wand"/></svg> 샘플로 구경하기</button></div>`;
   } else {
     const D=(st,uid2,step,tab,label)=>{
       const cls=st==='full'?'b-green':st==='part'?'b-amber':'b-gray';
